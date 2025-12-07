@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Document</title>
+    <script type="module" src="app.js"></script>
+    <link rel="stylesheet" href="tw.css">
+</head>
+<body class="bg-[#181818]">
+
+<header class="p-4 flex justify-between items-center fixed md:relative bg-[#181818] w-screen z-10">
+    <div class="flex items-center">
+        <img src="./Картинки/image.png" alt="Logo" class="w-32 h-auto md:w-48 md:h-16 mr-4"> <!-- Логотип -->
+        <nav class="hidden md:block">
+            <ul class="flex justify-center gap-10 text-xl ml-64">
+                <li><a href="#" class="text-white hover:text-blue-500 transition duration-200">Home</a></li>
+                <li><a href="#" class="text-white hover:text-blue-500 transition duration-200">Product</a></li>
+                <li><a href="#" class="text-white hover:text-blue-500 transition duration-200">About</a></li>
+                <li><a href="#" class="text-white hover:text-blue-500 transition duration-200">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+    <button class="text-white border border-white px-4 py-2 md:w-32 md:mr-16 md:px-6 md:py-3 hover:text-blue-500 transition duration-200">
+      Login
+  </button>
+  
+    <button class="block md:hidden ml-4" id="burger_btn"></button>
+</header>
+
+<nav class="p-8 h-screen w-screen hidden fixed bg-[#181818] top-[4rem] z-0" id="burger_menu">
+    <ul class="flex flex-col justify-between gap-10 text-xl">
+        <li><a href="#" class="text-white hover:text-blue-500 transition duration-200">Home</a></li>
+        <li><a href="#" class="text-white hover:text-blue-500 transition duration-200">Product</a></li>
+        <li><a href="#" class="text-white hover:text-blue-500 transition duration-200">About</a></li>
+        <li><a href="#" class="text-white hover:text-blue-500 transition duration-200">Contact</a></li>
+    </ul>
+</nav>
+
+<main class="flex flex-col items-center justify-center pt-20">
+  <h1 class="text-white text-4xl md:text-6xl font-graphik text-center">Work at the speed <br> of thought</h1>
+  <p class="text-white text-sm md:text-base p-2 text-center mt-8">
+      Most calendars are designed for teams. Slate is designed for <br> freelancers who want a simple way to plan their schedule.
+  </p>
+  <div class="flex flex-col md:flex-row justify-center space-y-4 md:space-y-0 md:space-x-4 mt-12">
+      <button class="bg-[#4452FE] text-white py-2 px-6 mr-1">Try Again</button>
+      <button class="bg-transparent border-2 border-white text-white py-2 px-4">Learn More</button>
+  </div>
+
+  <div class="mt-6">
+    <img src="./Картинки/image copy 4.png" alt="" class="w-full h-auto">
+    <img src="./Картинки/image copy 6.png" alt="" class="w-full h-auto -mt-20 md:-mt-80">
+</div>
+
+
+
+
+  <!-- Здесь добавлен отступ -->
+</main>
+
+<section class="flex flex-col items-center justify-center">
+    <div class="w-1 h-10 bg-[#181818]"></div>
+</section>
+
+
+<section class="flex flex-col items-center justify-center mt-80 pt-20 h-screen md:mt-36">
+
+    <h2 class="text-white text-2xl md:text-4xl font-graphik text-center p-2 mt-72">FEATURES</h2>
+    <p class="text-white text-sm md:text-base p-2 text-center mt-3">Most calendars are designed for teams. Slate is designed for <br> freelancers who want a simple way to plan their schedule.</p>
+  
+    <div class="mt-8 md:mt-14 flex flex-col md:flex-row justify-center items-start">
+  
+        <!-- Изображение для мобильных устройств -->
+        <img src="./Картинки/image copy 7.png" alt="" class="block md:hidden w-full h-auto mb-4">
+  
+        <!-- Контейнер для картинки 5 и трёх div-ов (только в десктопе) -->
+        <div class="flex flex-col md:flex-row items-start">
+            <!-- Изображение для десктопа -->
+            <img src="./Картинки/image copy 5.png" alt="" class="hidden md:block w-1/2 h-auto ml-40">
+            
+            <!-- Контейнер для трёх div-ов -->
+            <div class="flex flex-col space-y-6 mb-64">
+                <!-- Первый div -->
+                <div class="bg-[#181818] p-4 rounded-md flex items-start mb-4">
+                    <img src="./Картинки/image copy 8.png" alt="Image 1" class="w-6 h-6 object-cover mr-4 mt-2">
+                    <div class="flex-1">
+                        <h3 class="text-white text-lg">A single source <br> of truth</h3>
+                        <p class="text-white mt-5">When you add work to your <br> Slate calendar, we automatically <br> calculate useful insights.</p>
+                    </div>
+                </div>
+
+                <!-- Второй div -->
+                <div class="bg-[#181818] p-4 rounded-md flex items-start mb-4">
+                    <img src="./Картинки/image copy 9.png" alt="Image 1" class="w-6 h-6 object-cover mr-4 mt-2">
+                    <div class="flex-1">
+                        <h3 class="text-white text-lg">Intuitive <br> interface</h3>
+                        <p class="text-white mt-5">When you add work to your <br> Slate calendar, we automatically <br> calculate useful insights.</p>
+                    </div>
+                </div>
+
+                <!-- Третий div -->
+                <div class="bg-[#181818] p-4 rounded-md flex items-start mb-4">
+                    <img src="./Картинки/image copy 10.png" alt="Image 1" class="w-7 h-3 object-cover mr-4 mt-2">
+                    <div class="flex-1">
+                        <h3 class="text-white text-lg">Or with rules</h3>
+                        <p class="text-white mt-5">When you add work to your <br> Slate calendar, we automatically <br> calculate useful insights.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="flex flex-col items-center justify-center">
+    <div class="w-1 h-20 md:h-10  bg-[#181818]"></div>
+</section>
+
+
+<section class="flex flex-col items-center justify-center mt-96 pt-20 h-screen md:mt-48 md:pt-8"> 
+    <h2 class="text-white text-2xl md:text-4xl font-graphik text-center p-2 mt-96">Contacts</h2>
+    <p class="text-white text-sm md:text-base p-2 text-center mt-3">We focus on ergonomics and meeting you where you work. <br> It's only a keystroke away.</p>
+    <div class="flex flex-col md:flex-row justify-center space-y-4 md:space-y-0 md:space-x-4 mt-6">
+        <div class="bg-white p-6 rounded-md shadow-lg w-60 h-full md:w-80 md:h-full">
+            <h3 class="text-black text-lg text-center font-semibold">Work</h3>
+            <p class="text-[#5C5C5C] text-center mt-4 text-sm">Ever wondered if you're too reliant <br> on a client for work? Slate helps <br> you identify.</p> <!-- Уменьшен размер текста -->
+            <button class="bg-[#4452FE] text-white py-1 px-2 ml-14 mt-6 md:py-2 md:px-4 md:ml-24 md:mt-12">Sign Up</button>
+            <img src="./Картинки/image copy 11.png" alt="" class="w-36 md:w-full ml-5 md:ml-1 mt-3 md:mt-5">
+        
+        </div>
+    
+        <div class="bg-white p-6 rounded-md shadow-lg w-60 h-full md:w-80 md:h-full">
+            <h3 class="text-black text-lg text-center font-semibold">Design with real data</h3>
+            <p class="text-[#5C5C5C] text-center mt-4 text-sm">Ever wondered if you're too reliant <br> on a client for work? Slate helps <br> you identify.</p> <!-- Уменьшен размер текста -->
+            <button class="bg-[#4452FE] text-white py-1 px-2 ml-12 mt-6 md:py-2 md:px-4 md:ml-20 md:mt-4">Try For Free</button>
+            <img src="./Картинки/image copy 12.png" alt="" class="w-full ml-1 md:ml-1 mt-3 md:mt-5">
+        
+        </div>
+    </div>
+    
+</section>
+
+
+<section class="flex flex-col items-center justify-center">
+    <div class="w-1 h-80 md:h-10"></div>
+</section>
+
+
+    <!-- Часть 1: Gallery -->
+    <section class="h-screen flex items-center justify-center flex-col md:mt-80 mt-40">
+        <h2 class="text-white text-2xl md:text-4xl font-graphik text-center mt-96 md:mt-48 p-2">Gallery</h2>
+        <p class="text-white text-sm md:text-base p-2 text-center mt-3">
+            We focus on ergonomics and meeting you where you work. <br> It's only a keystroke away.
+        </p>
+
+        <div class="mt-6 hidden md:grid md:grid-cols-4 gap-4">
+            <!-- Десктопная версия: 4 изображения сверху -->
+            <div class="flex justify-center">
+                <img src="./Картинки/image copy 13.png" alt="Image 1" class="w-60 h-auto ml-80">
+            </div>
+            <div class="flex justify-center">
+                <img src="./Картинки/image copy 14.png" alt="Image 2" class="w-60 h-auto ml-24">
+            </div>
+            <div class="flex justify-center">
+                <img src="./Картинки/image copy 15.png" alt="Image 3" class="w-60 h-auto mr-36">
+            </div>
+            <div class="flex justify-center">
+                <img src="./Картинки/image copy 16.png" alt="Image 4" class="w-60 h-auto mr-96">
+            </div>
+        </div>
+
+        <div class="mt-6 hidden md:grid md:grid-cols-3 gap-4">
+            <!-- Новые изображения снизу для десктопной версии -->
+            <div class="flex justify-center">
+                <img src="./Картинки/image copy 17.png" alt="Image 5" class="w-96 h-auto ml-80">
+            </div>
+            <div class="flex justify-center">
+                <img src="./Картинки/image copy 18.png" alt="Image 6" class="w-60 h-auto">
+            </div>
+            <div class="flex justify-center">
+                <img src="./Картинки/image copy 19.png" alt="Image 7" class="w-96 h-auto mr-80">
+            </div>
+        </div>
+
+        <div class="mt-6 grid grid-cols-1 md:hidden gap-4">
+            <!-- Мобильная версия: 4 изображения вертикально -->
+            <div class="flex justify-center">
+                <img src="./Картинки/image copy 20.png" alt="Mobile Image 1" class="w-40 h-auto mt-8 rounded-md">
+            </div>
+            <div class="flex justify-center">
+                <img src="./Картинки/image copy 21.png" alt="Mobile Image 2" class="w-44 h-auto rounded-md">
+            </div>
+            <div class="flex justify-center">
+                <img src="./Картинки/image copy 22.png" alt="Mobile Image 3" class="w-40 h-auto rounded-md">
+            </div>
+            <div class="flex justify-center">
+                <img src="./Картинки/image copy 23.png" alt="Mobile Image 4" class="w-40 h-auto mt-1 rounded-md">
+            </div>
+        </div>
+
+        <button class="text-white border border-white px-4 py-2 w-32 mt-8 md:w-36 md:mr-1 md:px-6 md:py-3 hover:text-blue-500 transition duration-200">
+            See more
+        </button>
+    </section>
+
+    <section class="flex flex-col items-center justify-center">
+        <div class="w-1 h-20 md:h-10"></div>
+    </section>
+
+
+    <!-- Часть 2: Partners -->
+    <section class="h-screen flex flex-col items-center justify-center md:mt-60 mt-96">
+        <h2 class="text-white text-2xl md:text-4xl font-graphik text-center p-2">Partners</h2>
+        <p class="text-white text-sm md:text-base p-2 text-center mt-3">
+            We focus on ergonomics and meeting you where you work. <br> It's only a keystroke away.
+        </p>
+
+        <div class="mt-20 grid grid-cols-3 gap-6 md:hidden">
+            <!-- Мобильная версия: 2 ряда по 3 изображения с меньшим размером -->
+            <div class="flex justify-center">
+                <img src="./Картинки/image copy 24.png" alt="Image 1" class="w-14 h-14">
+            </div>
+            <div class="flex justify-center">
+                <img src="./Картинки/image copy 25.png" alt="Image 2" class="w-14 h-14">
+            </div>
+            <div class="flex justify-center">
+                <img src="./Картинки/image copy 26.png" alt="Image 3" class="w-14 h-14">
+            </div>
+
+            <div class="flex justify-center">
+                <img src="./Картинки/image copy 27.png" alt="Image 4" class="w-14 h-14">
+            </div>
+            <div class="flex justify-center">
+                <img src="./Картинки/image copy 28.png" alt="Image 5" class="w-14 h-14">
+            </div>
+            <div class="flex justify-center">
+                <img src="./Картинки/image copy 29.png" alt="Image 6" class="w-16 h-auto">
+            </div>
+        </div>
+
+        <div class="mt-20 hidden md:grid md:grid-cols-6 gap-6">
+            <!-- Десктопная версия: изображения по 6 в ряд -->
+            <div class="flex justify-center">
+                <img src="./Картинки/image copy 24.png" alt="Image 1" class="w-10 h-auto">
+            </div>
+            <div class="flex justify-center">
+                <img src="./Картинки/image copy 25.png" alt="Image 2" class="w-10 h-auto">
+            </div>
+            <div class="flex justify-center">
+                <img src="./Картинки/image copy 26.png" alt="Image 3" class="w-10 h-auto">
+            </div>
+            <div class="flex justify-center">
+                <img src="./Картинки/image copy 27.png" alt="Image 4" class="w-10 h-auto">
+            </div>
+            <div class="flex justify-center">
+                <img src="./Картинки/image copy 28.png" alt="Image 5" class="w-10 h-auto">  
+            </div>
+            <div class="flex justify-center">
+                <img src="./Картинки/image copy 29.png" alt="Image 6" class="w-28 h-auto">
+            </div>
+        </div>
+
+        <button class="text-white border border-white px-4 py-2 w-32 mt-14 md:mt-16 md:w-36 md:mr-1 md:px-6 md:py-3 hover:text-blue-500 transition duration-200">
+            All Partners
+        </button>
+    </section>
+
+
+    <section class="flex flex-col items-center justify-center">
+        <div class="w-1 h-36 md:h-10"></div>
+    </section>
+
+
+    
+    <!-- Часть 3: Testimonials -->
+    <section class="h-screen flex flex-col items-center justify-center md:mt-60 mt-80">
+        <h2 class="text-white text-2xl p-2">Testimonials</h2>
+        
+
+        <div class="hidden md:flex flex-wrap justify-center space-x-4">
+            <!-- Десктопная версия -->
+            <div class="bg-[#181818] rounded-lg border-2 border-[#DEDEDE] pt-9 pb-9 pl-9 pr-9 mt-6 max-w-md w-full flex">
+                <div class="flex-shrink-0">
+                    <img src="./Картинки/image copy 30.png" alt="Testimonial Photo" class="w-12 h-12 rounded-full">
+                </div>
+                <div class="ml-4">
+                    <div class="text-white text-lg font-medium">Claire Bell <br> Designer</div>
+                    <p class="text-white mt-2 mr-2">
+                        Slate helps you see how many more days 
+                        you need to work to reach your financial 
+                        goal for the month and year. Slate helps 
+                        you see how many more days 
+                        you need to work to reach your financial 
+                        goal for the month and year.your financial 
+                        goal for the month and year.
+                    </p>
+                </div>
+            </div>
+            
+    
+            <div class="bg-[#181818] rounded-lg border-2 border-[#DEDEDE] pt-9 pb-9 pl-9 pr-9 mt-6 max-w-md w-full flex h-72">
+                <div class="flex-shrink-0">
+                    <img src="./Картинки/image copy 31.png" alt="Testimonial Photo" class="w-12 h-12 rounded-full">
+                </div>
+                <div class="ml-4">
+                    <div class="text-white text-lg font-medium">Francisco Lane <br> Designer</div>
+                    <p class="text-white mt-2 mr-2">
+                        Slate helps you see how many more days 
+                        you need to work to reach your financial 
+                        goal for the month and year. Slate helps 
+                        you see how many more days 
+                        you need to work to reach your financial 
+                        goal for the month and year.your financial 
+                        goal for the month and year.
+                    </p>
+                </div>
+            </div>
+    
+                <div class="bg-[#181818] rounded-lg border-2 border-[#DEDEDE] pt-9 pb-9 pl-9 pr-9 mt-6 max-w-md w-full h-72 flex">
+                    <div class="flex-shrink-0">
+                        <img src="./Картинки/image copy 32.png" alt="Testimonial Photo" class="w-12 h-12 rounded-full">
+                    </div>
+                    <div class="ml-4">
+                        <div class="text-white text-lg font-medium">Ralph Fisher <br> Designer</div>
+                        <p class="text-white mt-2 mr-2">
+                            Slate helps you see how many more days 
+                            you need to work to reach your financial 
+                            goal for the month and year. Slate helps 
+                            you see how many more days 
+                            you need to work to reach your financial 
+                            goal for the month and year.your financial 
+                            goal for the month and year.
+                        </p>
+                    </div>
+                </div>
+    
+                <div class="bg-[#181818] rounded-lg border-2 border-#DEDEDE pt-9 pb-9 pl-9 pr-9 mt-1 max-w-md w-full h-72 flex">
+                    <div class="flex-shrink-0">
+                        <img src="./Картинки/image copy 33.png" alt="Testimonial Photo" class="w-12 h-12 rounded-full">
+                    </div>
+                    <div class="ml-4">
+                        <div class="text-white text-lg font-medium">Jorge Murphy <br> Designer</div>
+                        <p class="text-white mt-2 mr-2">
+                            Slate helps you see how many more days 
+                            you need to work to reach your financial 
+                            goal for the month and year. Slate helps 
+                            you see how many more days 
+                            you need to work to reach your financial 
+                            goal for the month and year.your financial 
+                            goal for the month and year.
+                        </p>
+                    </div>
+                </div>
+        </div>
+    
+
+
+
+        <div class="md:hidden flex flex-col items-center gap-4">
+            <!-- Мобильная версия -->
+            <div class="bg-[#181818] rounded-lg border-2 border-[#565656] p-4 mt-6 max-w-md w-60 flex">
+                <div class="flex-shrink-0">
+                    <img src="./Картинки/image copy 34.png" alt="Testimonial Photo" class="w-12 h-12 rounded-full">
+                </div>
+                <div class="ml-4">
+                    <div class="text-white text-lg font-medium">Wade Steward <br> Designer</div>
+                    <p class="text-gray-300 mt-2">
+                        Slate helps you see how many more days you need to work to reach your financial goal for the month and year.
+                    </p>
+
+                </div>
+            </div>
+    
+            <div class="bg-[#181818] rounded-lg border-2 border-[#565656] p-4 mt-6 max-w-md w-60 flex">
+                <div class="flex-shrink-0">
+                    <img src="./Картинки/image copy 35.png" alt="Testimonial Photo" class="w-12 h-12 rounded-full">
+                </div>
+                <div class="ml-4">
+                    <div class="text-white text-lg font-medium">Philip Watson <br> Designer</div>
+                    <p class="text-gray-300 mt-2">
+                        Slate helps you see how many more days you need to work to reach your financial goal for the month and year.
+                    </p>
+                </div>
+            </div>
+    
+            <div class="bg-[#181818] rounded-lg border-2 border-[#565656] p-4 mt-6 max-w-md w-60 flex">
+                <div class="flex-shrink-0">
+                    <img src="./Картинки/image copy 36.png" alt="Testimonial Photo" class="w-12 h-12 rounded-full">
+                </div>
+                <div class="ml-4">
+                    <div class="text-white text-lg font-medium">Arthur Wilson <br> Designer</div>
+                    <p class="text-gray-300 mt-2">
+                        Slate helps you see how many more days you need to work to reach your financial goal for the month and year.
+                    </p>
+                </div>
+            </div>
+    
+            <div class="bg-[#181818] rounded-lg border-2 border-[#565656] p-4 mt-6 max-w-md w-60 flex">
+                <div class="flex-shrink-0">
+                    <img src="./Картинки/image copy 37.png" alt="Testimonial Photo" class="w-12 h-12 rounded-full">
+                </div>
+                <div class="ml-4">
+                    <div class="text-white text-lg font-medium">Regina Black <br> Designer</div>
+                    <p class="text-gray-300 mt-2">
+                        Slate helps you see how many more days you need to work to reach your financial goal for the month and year.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="flex flex-col items-center justify-center">
+        <div class="w-1 h-36 md:h-10"></div>
+    </section>
+
+
+    <!-- Часть 4: Open -->
+    <section class="h-screen flex items-center justify-center md:mt-52 mt-96">
+        <div class="bg-[#1E1E1E] md:bg-[#343434] md:p-4 shadow-lg max-w-4xl w-full flex flex-col md:flex-row p-6 rounded-none md:rounded-3xl"> <!-- Острые углы на мобильной версии, округлые на десктопе -->
+            <div class="flex-1 mr-4">
+                <!-- Заголовок для мобильной версии -->
+                <h2 class="text-white text-3xl ml-6 md:text-4xl mt-16 text-center md:hidden mb-4 md:mb-6 md:mt-12">
+                    OpenType <br> feature and <br> Variable fonts
+                </h2>
+                <!-- Заголовок для десктопной версии -->
+                <h2 class="text-white text-4xl mt-12 ml-16 hidden md:block text-left mb-4">OpenType feature <br> and Variable fonts</h2>
+                <button class="bg-[#4452FE] text-white py-2 ml-12 px-12 mt-6 transition duration-300 ease-in-out transform hover:scale-105 md:py-2 md:px-14 md:ml-16 md:mt-10">
+                    Try For Free
+                </button>
+            </div>
+            <div class="w-full md:w-1/2 flex-shrink-0">
+                <img src="./Картинки/image copy 39.png" alt="Mobile Description" class="w-full h-56 object-cover mt-14 md:hidden"> <!-- Изображение для мобильной версии -->
+                <img src="./Картинки/image copy 38.png" alt="Desktop Description" class="hidden md:block w-full h-72 ml-4 rounded-4xl"> <!-- Округлые углы для десктопного изображения и скрытие на мобильной версии -->
+            </div>
+        </div>
+    </section>
+    
+    
+    
+    
+
+    <!-- Часть 5: Footer -->
+    <section class="h-96 flex flex-col md:mt-28 mt-32">
+        <div class="flex flex-col md:flex-row w-full max-w-3xl md:max-w-7xl justify-between mt-6">
+            <div class="flex-1 mx-1 ml-12 mt-10 md:ml-24 ">
+                <h3 class="text-white text-lg mb-2">Fingertipe</h3>
+                <p class="text-white mt-8">Home</p>
+                <p class="text-white mt-3">Examples</p>
+                <p class="text-white mt-3">Pricing</p>
+                <p class="text-white mt-3">Updates</p>
+            </div>
+            <div class="flex-1 mx-1 mt-10 ml-12 md:ml-24">
+                <h3 class="text-white text-lg mb-2">Resources</h3>
+                <p class="text-white mt-8">Home</p>
+                <p class="text-white mt-3">Examples</p>
+                <p class="text-white mt-3">Pricing</p>
+                <p class="text-white mt-3">Updates</p>
+            </div>
+            <div class="flex-1 mx-1 mt-10 ml-12 md:ml-24">
+                <h3 class="text-white text-lg mb-2">About</h3>
+                <p class="text-white mt-8">Home</p>
+                <p class="text-white mt-3">Examples</p>
+                <p class="text-white mt-3">Pricing</p>
+                <p class="text-white mt-3">Updates</p>
+            </div>
+            <div class="flex w-full max-w-5xl mt-10 ml-3 md:ml-52"> <!-- Добавлен отступ ml-6 -->
+                <div class="flex flex-col items-start ml-4"> <!-- Изменен класс на items-start для выравнивания -->
+                    <div class="flex flex-col"> <!-- Вертикальное расположение картинок -->
+                        <img src="./Картинки/image copy 40.png" alt="Image 1" class="mb-4 w-10"> <!-- Размеры фиксированы для первого изображения -->
+                        <img src="./Картинки/image copy 41.png" alt="Image 2" class="mb-4 w-10"> <!-- Размеры фиксированы для второго изображения -->
+                    </div>
+                    <div class="flex mt-4">
+                        <img src="./Картинки/image copy 42.png" alt="Image 3" class="w-7 mb-4 mx-2"> <!-- Первая горизонтальная картинка -->
+                        <img src="./Картинки/image copy 43.png" alt="Image 4" class="w-7 mb-4 mx-2"> <!-- Вторая горизонтальная картинка -->
+                        <img src="./Картинки/image copy 44.png" alt="Image 5" class="w-7 mb-4 mx-2"> <!-- Третья горизонтальная картинка -->
+                    </div>
+                    
+                </div>
+                <div class="flex flex-col mr-14"> <!-- Текстовая область остается рядом с изображениями -->
+                    <p class="text-white mb-2">7480 Mockingbird Hill undefined</p>
+                    <p class="text-white mt-2">(239) 555-0108</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
